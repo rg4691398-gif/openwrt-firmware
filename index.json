@@ -1,0 +1,9 @@
+{
+  "devices": {
+    "ath79/tplink_archer-c6-v3": {
+      "version": "v1",
+      "bin_url": "https://github.com/rg4691398-gif/openwrt-firmware/releases/download/v1/fw__ath79_tplink_archer-c6-v3.bin",
+      "sha256": "PUT_SHA256_HERE"
+    }
+  }
+}
